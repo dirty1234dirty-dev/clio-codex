@@ -3,7 +3,7 @@ name: clio-codex
 description: "把研究問題走成一條可交付的學術流水線：界定問題、檢索與篩選文獻、精讀成閱讀卡、建立論證與草稿、語言潤色、模擬審稿、審稿回覆與修訂包，全程守住引用與資料誠信。Use when the user asks for a literature review with verified citations, deep-reading paper cards, academic English polishing, manuscript drafting, mock peer review, a response letter to reviewers, or a research proposal. 觸發詞：論文、文獻回顧、文獻、引用、參考文獻、潤色、投稿、審稿、回覆信、研究計畫、學術、精讀、manuscript、literature review、citation、paper card。"
 license: MIT
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
   language: "zh-TW"
   tags: [academic-writing, literature-review, citation, peer-review, research]
 ---
