@@ -209,3 +209,14 @@ MIT. See [LICENSE](LICENSE). You may use, modify, and redistribute this skill; k
 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=clio-codex) builds agent skills, LLM tooling, and cross-platform software. Visit [olithm.com](https://olithm.com/) for products, services, and support.
 
 If this skill saves you time, star the repository or share it with someone who needs it.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：學術寫作 Agent Skill · 文獻回顧 · 審稿回覆（點開展開）</summary>
+
+**繁中**：學術寫作技能、學術 Agent Skill、文獻回顧、文獻檢索、精讀、閱讀卡、論文草稿、學術潤色、模擬審稿、審稿回覆信、研究計畫、引用查核、peer review
+
+**English**: academic writing agent skill · literature review · paper reading cards · manuscript drafting · academic polishing · mock peer review · reviewer response letter · research proposal
+
+</details>

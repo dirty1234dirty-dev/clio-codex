@@ -202,3 +202,14 @@ Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=rep
 ## English summary
 
 Clio Codex is a standalone Agent Skill that runs an academic research pipeline end to end: scoping the question, designing a reproducible search, screening literature, building deep-reading cards, mapping claims to evidence, drafting, polishing without changing facts, running a mock review, and writing point-by-point response letters. It is journal-agnostic and treats specific venues only as formatting examples. Integrity rules are explicit: no invented references or data, a clear distinction between "not found" and "does not exist", and a request for source PDFs when full text is unavailable. All methods are documented in three references and a fictional reading-card example.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：學術寫作 Agent Skill · 文獻回顧 · 審稿回覆（點開展開）</summary>
+
+**繁中**：學術寫作技能、學術 Agent Skill、文獻回顧、文獻檢索、精讀、閱讀卡、論文草稿、學術潤色、模擬審稿、審稿回覆信、研究計畫、引用查核、peer review
+
+**English**: academic writing agent skill · literature review · paper reading cards · manuscript drafting · academic polishing · mock peer review · reviewer response letter · research proposal
+
+</details>
