@@ -6,7 +6,7 @@
   <a href="https://github.com/dirty1234dirty-dev/clio-codex"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-clio--codex-0D1117?style=flat-square&logo=github&logoColor=white"></a>
   <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=clio-codex"><img alt="OLITHM" src="https://img.shields.io/badge/OLITHM-olithm.com-D4A574?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <img alt="Agent Skill" src="https://img.shields.io/badge/Agent%20Skill-Mousai%20Atelier-8B5CF6?style=flat-square">
-  <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
+  <img alt="AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-3DA639?style=flat-square">
 </p>
 
 <p align="center"><a href="README.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a></p>
@@ -145,7 +145,7 @@ clio-codex/
 ├── README.md                     # English guide
 ├── README.zh-TW.md               # 你在讀的這一頁
 ├── README.zh-CN.md               # 简体中文版
-├── LICENSE                       # MIT
+├── LICENSE                       # AGPL-3.0
 ├── assets/
 │   ├── banner.jpg              # 1600×500 系列 banner
 │   ├── demo.png                  # 1792×1024 主視覺
@@ -162,7 +162,7 @@ clio-codex/
 
 ## 獨立性
 
-本專案是 Mousai Atelier 系列的一員，但完全獨立：自帶方法文件、範例與 MIT 授權，不引用其他專案，也不要求先安裝任何技能。缺少網路或全文資料庫時，它以檢索計畫、篩選表與閱讀卡模板完成交付，並標明限制。版本與發布以本資料夾為單位，可直接抽成獨立倉庫。
+本專案是 Mousai Atelier 系列的一員，但完全獨立：自帶方法文件、範例與 AGPL-3.0 授權，不引用其他專案，也不要求先安裝任何技能。缺少網路或全文資料庫時，它以檢索計畫、篩選表與閱讀卡模板完成交付，並標明限制。版本與發布以本資料夾為單位，可直接抽成獨立倉庫。
 
 ## 客製化
 
@@ -230,7 +230,7 @@ Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=rep
 
 ## 授權
 
-本專案以 MIT 授權發布。所有文字、示例與程式均為原創；專案內不含其他專案的程式碼，也不標註來源。可自由使用、修改與再發布，請保留本專案的授權聲明。
+本專案以 GNU AGPL-3.0 授權發布。所有文字、示例與程式均為原創；專案內不含其他專案的程式碼，也不標註來源。可自由使用、修改與再發布；若將修改版作為網路服務提供，必須依 AGPL 提供對應原始碼。
 
 ## English summary
 
